@@ -4,37 +4,44 @@
 <meta charset="utf-8">
 <title>Adam Haikal portfolio</title>
 <meta name="description" content="Adam Haikal, Computer Systems and Networks student. Network automation, Cisco, mobile and web projects.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adam Haikal, networks and software">
+<meta property="og:description" content="Computer Systems and Networks student. Network automation, Cisco, mobile and web projects.">
+<meta property="og:url" content="https://adamhaikal.vercel.app/">
+<meta property="og:image" content="https://adamhaikal.vercel.app/img/preview.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#dfe3da,#111938);--ink:light-dark(#1c2a5e,#dfe3da);--soft:light-dark(#4a5580,#a9b2c9);--line:light-dark(#aab2b4,#34406f);--con:light-dark(#1c2a5e,#dfe3da);--cont:light-dark(#e9ede4,#1c2a5e);--cons:light-dark(#aab6dc,#4a5580);--hot:light-dark(#ff9a94,#b3222b);--red:#c92d36;--mono:"Spline Sans Mono",ui-monospace,Consolas,monospace}
+:root{color-scheme:light dark;--bg:light-dark(#dfe3da,#111938);--ink:light-dark(#1c2a5e,#dfe3da);--soft:light-dark(#4a5580,#a9b2c9);--line:light-dark(#aab2b4,#34406f);--con:light-dark(#1c2a5e,#dfe3da);--cont:light-dark(#e9ede4,#1c2a5e);--cons:light-dark(#aab6dc,#4a5580);--hot:light-dark(#ff9a94,#b3222b);--red:#c92d36;--fo:var(--ink);--mono:"Spline Sans Mono",ui-monospace,Consolas,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Spline Sans","Segoe UI",sans-serif;overflow-x:clip}
 h1,h2,h3{font-weight:600;line-height:1.08;margin:0;letter-spacing:-.02em;text-wrap:balance}h2{font-size:clamp(32px,4.4vw,46px)}h3{font-size:22px;line-height:1.2}
 p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:.18em}img{max-width:100%;height:auto;display:block}figure{margin:0}
-button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--fo);outline-offset:3px}.inv,.con{--fo:var(--cont)}
 .band{padding:clamp(48px,7vw,92px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
 .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 56px;align-items:end}.meta{color:var(--soft);font-weight:500;margin-top:10px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;margin-top:52px;align-items:start}.two p{margin-top:12px}
 .inv{background:var(--con);color:var(--cont);--soft:var(--cons);--line:light-dark(#46548c,#aab2b4)}.small{font-size:14px;color:var(--soft)}
-@media(max-width:820px){.top,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.top,.two{grid-template-columns:minmax(0,1fr)}.two{margin-top:36px}}@media(max-width:520px){.band{padding-block:40px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:10px max(5vw,16px)}nav a{display:flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline}nav a:first-child{margin-right:auto;font-family:var(--mono)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:wrap;gap:0 24px;padding:10px max(5vw,16px)}nav a{display:flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline}nav a:first-child{margin-right:auto;font-family:var(--mono)}
 .hero{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1fr);gap:28px clamp(28px,4vw,64px);align-items:center;padding:clamp(12px,3vw,40px) max(5vw,16px) clamp(40px,6vw,80px);max-width:1400px;margin:auto}
 .hero h1{font-size:clamp(40px,5.4vw,66px)}.hero p{margin-top:18px;font-size:18px}
 .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.go a{display:flex;align-items:center;min-height:48px;padding:6px 20px;border:2px solid var(--ink);font-weight:600;text-decoration:none}.go a:first-child{background:var(--red);border-color:var(--red);color:#fff}.go a:hover{text-decoration:underline}
 .con{background:var(--con);color:var(--cont);font:400 15px/1.55 var(--mono);border-radius:6px}
 #out{height:min(400px,56vh);min-height:300px;overflow:auto;padding:20px 20px 8px;overflow-wrap:anywhere;overscroll-behavior:contain}
-#out div{white-space:pre-wrap}#out .c{font-weight:600;margin-top:12px}#out .e{color:var(--hot)}#out .r{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:0 14px}#out a{font-weight:600}
+#out div{white-space:pre-wrap}#out .c{font-weight:600;margin-top:12px}#out .e{color:var(--hot)}#out .r{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:0 14px}#out a{font-weight:600}#out .r a{padding-block:3px}
 #f{display:flex;align-items:center;gap:8px;padding:6px 20px;border-top:1px solid color-mix(in srgb,var(--cont) 30%,transparent)}#f label{font-weight:600}
-#cli{flex:1;min-height:44px;border:0;background:none;color:inherit;font-size:16px;caret-color:var(--red);outline:0}#cli::placeholder{color:var(--cons);opacity:1}#f:focus-within{box-shadow:inset 0 0 0 2px var(--red)}
+#cli{flex:1;min-height:44px;border:0;background:none;color:inherit;font-size:16px;caret-color:var(--red);outline:0}#cli::placeholder{color:var(--cons);opacity:1}#f:focus-within{box-shadow:inset 0 0 0 3px var(--fo)}
 #chips{display:flex;flex-wrap:wrap;gap:8px;padding:12px 20px 20px}
 .con button,.cbtn{min-height:44px;padding:4px 14px;background:none;color:inherit;border:1px solid currentColor;border-radius:4px;font:500 14px var(--mono)}.con button:hover,.cbtn:hover{background:var(--cont);color:var(--con)}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.con{font-size:14px;margin-inline:-8px}#out{padding-inline:14px}#f,#chips{padding-inline:14px}#out .r{grid-template-columns:minmax(0,7.5em) minmax(0,1fr)}}
@@ -53,31 +60,6 @@ Type a command, or press one below. Short forms like "sh proj" work too.</div></
 
 <main id="work">
 <style>
-.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2.4vw,32px);margin-top:44px}.phones img{width:100%;border:7px solid #10183a;border-radius:26px;background:#fff;box-shadow:0 0 0 1px var(--line)}
-figcaption{margin-top:12px;font-size:15px;line-height:1.4;color:var(--soft)}figcaption b{display:block;color:var(--ink);font-weight:600}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px;padding:28px clamp(18px,3vw,40px);background:var(--red);color:#fff}.nums b{display:block;font:600 clamp(28px,4vw,52px)/1.1 var(--mono);letter-spacing:-.05em;white-space:nowrap}
-.demo{padding:20px;font-size:14px}.tags{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.demo .tags button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;min-height:52px}
-.demo button:disabled{opacity:.55;cursor:default;background:none;color:inherit}
-#rc{list-style:none;margin:18px 0 0;padding:12px 0;border-block:1px dashed currentColor;min-height:92px}#rc li,.tot{display:flex;justify-content:space-between;gap:12px}.tot{font-weight:600;font-size:17px;padding:10px 0}
-#lg{min-height:112px;margin:14px 0 0;white-space:pre-line;max-width:none}.act{display:flex;flex-wrap:wrap;gap:8px}
-@media(max-width:820px){.phones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px)}.phones figure{flex:0 0 min(62vw,250px);scroll-snap-align:start}}
-@media(max-width:520px){.nums,.tags{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="obito" style="border-top:2px solid var(--ink)"><div class="in">
-<div class="top"><div><h2>Obito: tap a tag, pay on your phone, collect points</h2><p class="meta">Final year project, 2026. React Native, Expo, TypeScript, Firebase, Vercel, ESP32</p></div><p>Obito Thrift, a small second-hand clothing store, handled every item by hand, and its sales never reached a loyalty or stock record. I built one system for all three: a mobile app for customers, staff and the owner, a payment server, and an RFID reader.</p></div>
-<div class="phones" tabindex="0" role="group" aria-label="App screens">
-<figure><img src="img/home.webp" width="460" height="922" alt="Customer home screen with points balance and a self-checkout button"><figcaption><b>Customer</b>Points, vouchers and self-checkout</figcaption></figure>
-<figure><img src="img/paid.webp" width="460" height="922" alt="Receipt screen marked paid, with a voucher discount and points earned"><figcaption><b>Receipt</b>Shown once the server confirms payment</figcaption></figure>
-<figure><img src="img/stock.webp" width="460" height="922" alt="Staff stock screen with sold-out and last-one labels"><figcaption><b>Staff</b>Live stock, each item tied to an RFID tag</figcaption></figure>
-<figure><img src="img/insights.webp" width="460" height="922" alt="Owner insights screen listing slow-moving items"><figcaption><b>Owner</b>What sells, and what has sat too long</figcaption></figure></div>
-<p class="small" style="margin-top:14px">Screens show sample data. Payments run in Billplz's test environment.</p>
-<div class="nums"><div><b>17 of 17</b>automated payment server tests passed</div><div><b>128 of 129</b>tasks finished without help by 19 testers</div><div><b>4.89 / 5</b>average overall satisfaction</div></div>
-<div class="two"><div><h3>The hard part: never charge or reward twice</h3><p>A payment service can confirm the same payment more than once, and two people can pay for the last jacket at the same moment. If the phone saved the sale, points could be given twice.</p><p>So the app only sends the scanned items. The server looks up the prices, checks the signature on the payment message and saves the sale once. An oversold item is flagged for staff.</p><p><b>Try it:</b> tap some tags, pay, then send the same confirmation again.</p>
-<figure style="margin-top:28px"><img src="img/reader.jpg" width="1100" height="825" alt="ESP32 board on a breadboard wired to a blue RC522 RFID reader"><figcaption><b>The reader</b>The RC522 reads a 13.56 MHz tag and passes its ID to the ESP32 over SPI. The ESP32 sends it on over Wi-Fi.</figcaption></figure></div>
-<div class="con demo" role="group" aria-label="Checkout simulation"><div class="tags" id="tags"></div><ul id="rc"></ul><div class="tot"><span>Total</span><span id="tt">RM0.00</span></div><div class="act"><button id="pay">Pay</button><button id="again">Send confirmation again</button><button id="rst">Start over</button></div><p id="lg" aria-live="polite"></p><p style="color:var(--cons);max-width:none">A simplified simulation with sample prices.</p></div></div>
-</div></section>
-
-<style>
 ol.flow{list-style:none;margin:22px 0 0;padding:0}ol.flow li{padding:14px 0;border-top:1px solid var(--line)}
 .lane{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:24px 0 18px;font:500 14px/1.3 var(--mono);text-align:center}.lane::before{content:"";position:absolute;left:16.6%;right:16.6%;top:21px;height:3px;background:var(--line)}
 .lane span::before{content:"";display:block;width:44px;height:44px;margin:0 auto 8px;background:var(--con);border:3px solid currentColor;border-radius:50%;position:relative}.lane span:nth-child(2)::before{border-radius:6px}
@@ -93,12 +75,37 @@ ol.flow{list-style:none;margin:22px 0 0;padding:0}ol.flow li{padding:14px 0;bord
 </div></section>
 
 <style>
-.shots{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 28px;margin-top:44px;align-items:start}.shots figure:first-child{grid-row:span 2}.shots img{width:100%;border:1px solid var(--line);border-radius:6px}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2.4vw,32px);margin-top:44px}.phones img{width:100%;border:7px solid #10183a;border-radius:26px;background:#fff;box-shadow:0 0 0 1px var(--line)}
+figcaption{margin-top:12px;font-size:15px;line-height:1.4;color:var(--soft)}figcaption b{display:block;color:var(--ink);font-weight:600}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px;padding:28px clamp(18px,3vw,40px);background:var(--red);color:#fff}.nums b{display:block;font:600 clamp(28px,4vw,52px)/1.1 var(--mono);letter-spacing:-.05em;white-space:nowrap}
+.demo{padding:20px;font-size:14px}.tags{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.demo .tags button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;min-height:52px}
+.demo button:disabled{opacity:.55;cursor:default;background:none;color:inherit}
+#rc{list-style:none;margin:18px 0 0;padding:12px 0;border-block:1px dashed currentColor;min-height:92px}#rc li,.tot{display:flex;justify-content:space-between;gap:12px}.tot{font-weight:600;font-size:17px;padding:10px 0}
+#lg{min-height:112px;margin:14px 0 0;white-space:pre-line;max-width:none}.act{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:820px){.phones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px)}.phones figure{flex:0 0 min(62vw,250px);scroll-snap-align:start}}
+@media(max-width:520px){.nums{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:32px;padding-block:20px}.nums div{display:grid;grid-template-columns:8.6em minmax(0,1fr);gap:12px;align-items:center;font-size:15px;line-height:1.35}.nums b{font-size:24px}.demo .tags button{flex-direction:column;align-items:flex-start;justify-content:center;gap:0}}
+</style>
+<section class="band" id="obito"><div class="in">
+<div class="top"><div><h2>Obito: tap a tag, pay on your phone, collect points</h2><p class="meta">Final year project, 2026. React Native, Expo, TypeScript, Firebase, Vercel, ESP32</p></div><p>Obito Thrift, a small second-hand clothing store, handled every item by hand, and its sales never reached a loyalty or stock record. I built one system for all three: a mobile app for customers, staff and the owner, a payment server, and an RFID reader.</p></div>
+<div class="phones" tabindex="0" role="group" aria-label="App screens">
+<figure><img src="img/home.webp" width="460" height="922" alt="Customer home screen with points balance and a self-checkout button"><figcaption><b>Customer</b>Points, vouchers and self-checkout</figcaption></figure>
+<figure><img src="img/paid.webp" width="460" height="922" alt="Receipt screen marked paid, with a voucher discount and points earned"><figcaption><b>Receipt</b>Shown once the server confirms payment</figcaption></figure>
+<figure><img src="img/stock.webp" width="460" height="922" alt="Staff stock screen with sold-out and last-one labels"><figcaption><b>Staff</b>Live stock, each item tied to an RFID tag</figcaption></figure>
+<figure><img src="img/insights.webp" width="460" height="922" alt="Owner insights screen listing slow-moving items"><figcaption><b>Owner</b>What sells, and what has sat too long</figcaption></figure></div>
+<p class="small" style="margin-top:14px">Screens show sample data. Payments run in Billplz's test environment.</p>
+<div class="nums"><div><b>17 of 17</b>automated payment server tests passed</div><div><b>128 of 129</b>tasks finished without help by 19 testers</div><div><b>4.89 / 5</b>average overall satisfaction</div></div>
+<div class="two"><div><h3>The hard part: never charge or reward twice</h3><p>A payment service can confirm the same payment more than once, and two people can pay for the last jacket at the same moment. If the phone saved the sale, points could be given twice.</p><p>So the app only sends the scanned items. The server looks up the prices, checks the signature on the payment message and saves the sale once. An oversold item is flagged for staff.</p><p><b>Try it:</b> tap some tags, pay, then send the same confirmation again.</p>
+<figure style="margin-top:28px"><img src="img/reader.jpg" width="1100" height="825" alt="ESP32 board on a breadboard wired to a blue RC522 RFID reader"><figcaption><b>The reader</b>The RC522 reads a 13.56 MHz tag and passes its ID to the ESP32 over SPI. The ESP32 sends it on over Wi-Fi.</figcaption></figure></div>
+<div class="con demo" role="group" aria-label="Checkout simulation"><div class="tags" id="tags"></div><ul id="rc"></ul><div class="tot"><span>Total</span><span id="tt">RM0.00</span></div><div class="act"><button id="pay">Pay</button><button id="again">Send confirmation again</button><button id="rst">Start over</button></div><p id="lg" aria-live="polite"></p><p style="color:var(--cons);max-width:none">A simplified simulation with sample prices.</p></div></div>
+</div></section>
+
+<style>
+.shots{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 28px;margin-top:44px;align-items:start}.shots figure:first-child{grid-row:span 2}.shots button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}dialog{width:min(1240px,96vw);max-width:none;max-height:94vh;padding:0;border:0;background:var(--con);color:var(--cont);--fo:var(--cont)}dialog::backdrop{background:#0b1026d9}dialog form{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 14px}dialog .v{overflow:auto;max-height:calc(94vh - 62px)}dialog img{width:max(100%,860px);max-width:none}.shots img{width:100%;border:1px solid var(--line);border-radius:6px}
 .pts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:22px}.pts div{border-top:14px solid var(--c);padding:10px 6px 0 0;font-size:15px;line-height:1.35}.pts b{display:block;font-size:18px;font-weight:600;white-space:nowrap}
 @media(max-width:820px){.shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.shots figure:first-child{grid-column:1/-1}}
-@media(max-width:560px){.shots,.pts{grid-template-columns:minmax(0,1fr)}.pts{gap:14px}.pts div{border-top:0;border-left:14px solid var(--c);padding:2px 0 2px 14px}}
+@media(max-width:560px){.shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px)}.shots figure{flex:0 0 82%;scroll-snap-align:start}.pts{grid-template-columns:minmax(0,1fr)}.pts{gap:14px}.pts div{border-top:0;border-left:14px solid var(--c);padding:2px 0 2px 14px}}
 </style>
-<section class="band" id="fkpark"><div class="in">
+<section class="band" id="fkpark" style="border-top:2px solid var(--ink)"><div class="in">
 <div class="top"><div><h2>FKPark: campus parking, summons and demerit points</h2><p class="meta">Web Engineering project, semester 1 2025/2026. PHP, MySQL, JavaScript, Chart.js</p></div><p>A web app designed to replace paper parking summons at UMPSA's Faculty of Computing. Four of us each took one module. <b>Mine was the security side:</b> vehicle approvals, summons, demerit points and the security dashboard, from database design to screens.</p></div>
 <div class="shots"><figure><img src="img/fk-dash.webp" width="1500" height="966" alt="Security dashboard with summons totals and charts by violation type and month"><figcaption><b>Security dashboard</b>Summons by type and month, with filters for student, month and year</figcaption></figure>
 <figure><img src="img/fk-approve.webp" width="1500" height="966" alt="Vehicle approvals screen with approve and reject buttons"><figcaption><b>Vehicle approvals</b>Check the vehicle's document, then approve or reject</figcaption></figure>
@@ -118,28 +125,29 @@ ol.flow{list-style:none;margin:22px 0 0;padding:0}ol.flow li{padding:14px 0;bord
 </main>
 
 <style>
-.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px;margin-top:36px}.sk ul{list-style:none;margin:14px 0 0;padding:0}.sk li{padding:9px 0;border-top:1px solid var(--line)}.sk a{font-size:15px;color:var(--soft)}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:36px}.sk ul{list-style:none;margin:14px 0 0;padding:0}.sk li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 18px;border-top:1px solid var(--line)}.sk li span{display:flex;gap:16px}.sk a{display:flex;align-items:center;min-height:44px;font-size:15px;color:var(--soft)}
 #contact p{margin-top:14px;font-size:18px}#links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}#links a{display:flex;align-items:center;min-height:48px;padding:8px 20px;border:2px solid currentColor;font:500 16px var(--mono);text-decoration:none;overflow-wrap:anywhere}#links a:hover{background:var(--cont);color:var(--con)}
-@media(max-width:960px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.sk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.sk{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="skills"><div class="in"><h2>Skills, and where I used them</h2><div class="sk" id="sk"></div>
 <div class="two"><div><h3>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</h3><p>Earned in June 2026 and valid until June 2028.</p></div><div><h3>Off the keyboard</h3><p>I'm part of the UMP Sharks Rugby Club, where I drafted a sponsorship agreement with a merchandise supplier covering apparel, branding rights and joint promotion.</p></div></div></div></section>
 <footer class="band inv" id="contact"><div class="in"><h2>Let's talk networks</h2><p>I'm looking for network engineering and telco roles where I can also put my coding to work.</p><div id="links"></div></div></footer>
 
+<dialog id="big" aria-labelledby="bt"><form method="dialog"><b id="bt"></b><button class="cbtn">Close</button></form><div class="v" tabindex="0" role="group" aria-label="Enlarged screenshot"><img id="bi" alt=""></div></dialog>
 <script>
 {
 const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e},rm=n=>'RM'+n.toFixed(2);
 const LINKS=[['adamhaikal1231@gmail.com','mailto:adamhaikal1231@gmail.com'],['LinkedIn: damhkl','https://www.linkedin.com/in/damhkl/'],['GitHub: damhkl','https://github.com/damhkl']];
 $('links').innerHTML=LINKS.map(([t,h])=>`<a href="${h}">${t}</a>`).join('');
-const PR={obito:['Obito','RFID self-checkout, loyalty and stock app','React Native, TypeScript, Firebase, ESP32'],netconfig:['Net config','Config backup and change detection','Cisco, Python, Paramiko, Flask, PRTG'],fkpark:['FKPark','Security module of a campus parking app','PHP, MySQL, JavaScript, Chart.js'],wan:['WAN lab','Three branches on OSPF with ACLs','Cisco Packet Tracer'],server:['Server lab','AD, DNS, DHCP and IIS','Windows Server 2022, VirtualBox']};
+const PR={netconfig:['Net config','Config backup and change detection','Cisco, Python, Paramiko, Flask, PRTG'],obito:['Obito','RFID self-checkout, loyalty and stock app','React Native, TypeScript, Firebase, ESP32'],fkpark:['FKPark','Security module of a campus parking app','PHP, MySQL, JavaScript, Chart.js'],wan:['WAN lab','Three branches on OSPF with ACLs','Cisco Packet Tracer'],server:['Server lab','AD, DNS, DHCP and IIS','Windows Server 2022, VirtualBox']};
 const SK=[['Networking',[['Cisco routing, OSPF',['wan']],['Access control lists',['netconfig','wan']],['VLANs',['netconfig']],['PRTG monitoring',['netconfig']]]],['Systems and cloud',[['Windows Server 2022',['server']],['Active Directory, DNS, DHCP',['server']],['Firebase and Vercel',['obito']],['VirtualBox',['server']]]],['Back end',[['Python and Flask',['netconfig']],['PHP and MySQL',['fkpark']],['Paramiko over SSH',['netconfig']],['Payment server and API',['obito']]]],['Front end and mobile',[['React Native and Expo',['obito']],['TypeScript',['obito']],['Web dashboards and charts',['netconfig','fkpark']],['Role-based screens',['obito','fkpark']]]]];
-$('sk').innerHTML=SK.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(([t,p])=>`<li>${t}<br>${p.map(i=>`<a href="#${i}">${PR[i][0]}</a>`).join(', ')}</li>`).join('')}</ul></div>`).join('');
+$('sk').innerHTML=SK.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(([t,p])=>`<li>${t}<span>${p.map(i=>`<a href="#${i}">${PR[i][0]}</a>`).join('')}</span></li>`).join('')}</ul></div>`).join('');
 
 // Console. Each command returns lines: text, ['name','text'] for a two-column row, or {t,h} for a link
 const out=$('out'),cli=$('cli'),row=(a,b)=>[a,b];
 const CMD={
 'help':()=>[...HELP.map(([a,b])=>row(a,b)),'Every word can be shortened, as on a real router.'],
-'show projects':()=>[...Object.entries(PR).map(([k,v])=>row(k,v[1])),'Open one with "show project obito".'],
+'show projects':()=>[...Object.entries(PR).map(([k,v])=>[k,v[1],'#'+k]),'Click a name to open it, or type "show project netconfig".'],
 'show skills':()=>SK.map(([h,l])=>row(h,l.map(x=>x[0]).join(', '))),
 'show version':()=>[row('Name','Adam Haikal'),row('Studying','Computer Systems & Networks, UMPSA'),row('Certified','Oracle Cloud Infrastructure Foundations Associate'),row('Available','22 February to 7 August 2027, internship')],
 'show contact':()=>LINKS.map(([t,h])=>({t,h})),
@@ -151,7 +159,7 @@ const CMD={
 for(const k in PR)CMD['show project '+k]=()=>[PR[k][1],PR[k][2],{t:'Jump to '+PR[k][0],h:'#'+k}];
 const HELP=[['show projects','What I have built'],['show skills','Tools and languages'],['show version','Who I am'],['show contact','Email, LinkedIn, GitHub'],['ping adam','Check if I am reachable'],['clear','Empty the screen']];
 const find=s=>{const w=s.toLowerCase().trim().split(/\s+/),m=Object.keys(CMD).filter(c=>{const p=c.split(' ');return p.length===w.length&&p.every((x,i)=>x.startsWith(w[i]))});return m.includes(w.join(' '))?[w.join(' ')]:m};
-const print=l=>{let d;if(Array.isArray(l)){d=el('div','r');d.append(el('span','',l[0]),el('span','',l[1]))}else if(l.h){d=el('div');const a=el('a','',l.t);a.href=l.h;d.append(a)}else d=el('div',l.e?'e':'',l.e||l);out.append(d)};
+const print=l=>{let d;if(Array.isArray(l)){d=el('div','r');const n=el(l[2]?'a':'span','',l[0]);if(l[2])n.href=l[2];d.append(n,el('span','',l[1]))}else if(l.h){d=el('div');const a=el('a','',l.t);a.href=l.h;d.append(a)}else d=el('div',l.e?'e':'',l.e||l);out.append(d)};
 const hist=[];let hp=0;
 const run=s=>{s=s.trim();if(!s)return;hist.push(s);hp=hist.length;const c=el('div','c','adam-r1> '+s);out.append(c);const m=s==='?'?['help']:find(s);
  if(m.length===1)CMD[m[0]]().forEach(print);else print({e:m.length?'% Ambiguous command. Did you mean: '+m.join(', ')+'?':'% Invalid input. Type help to see the commands.'});
@@ -162,6 +170,10 @@ cli.onkeydown=e=>{if(e.key==='ArrowUp'||e.key==='ArrowDown'){e.preventDefault();
 ['show projects','show skills','show version','ping adam','show contact','configure terminal'].forEach(c=>{const b=el('button','',c);b.type='button';b.onclick=()=>run(c);$('chips').append(b)});
 run('show projects');out.scrollTop=0;
 
+// Enlarge screenshots
+for(const i of document.querySelectorAll('.shots img')){const b=el('button');b.type='button';b.setAttribute('aria-label','Enlarge: '+i.alt);i.replaceWith(b);b.append(i);b.onclick=()=>{$('bi').src=i.src;$('bi').alt=i.alt;$('bt').textContent=b.nextElementSibling.firstChild.textContent;$('big').showModal()}}
+$('big').onclick=e=>{if(e.target===$('big'))$('big').close()};
+
 // Checkout simulation
 const IT=[['Checked shirt',18],['Baseball cap',14],['Canvas tote',15],['Vintage hoodie',25]];let bk=[],paid=false,dup=0;
 const log=t=>$('lg').textContent=t,sum=()=>bk.reduce((a,i)=>a+IT[i][1],0);
@@ -169,7 +181,7 @@ const draw=()=>{$('rc').replaceChildren(...(bk.length?bk.map(i=>{const l=el('li'
 IT.forEach(([n,p],i)=>{const b=el('button');b.append(el('span','',n),el('span','','Tap tag'));b.onclick=()=>{bk.push(i);log('Tag read. '+n+' added.');draw()};$('tags').append(b)});
 $('pay').onclick=()=>{paid=true;const t=sum();log(`Server: prices taken from the database.\nServer: payment signature checked.\nServer: 1 sale saved, ${rm(t)}, ${t} points added.`);draw()};
 $('again').onclick=()=>{dup++;const t=sum();log(`Server: same confirmation received again.\nServer: already saved, so ignored (${dup} ${dup>1?'duplicates':'duplicate'}).\nStill 1 sale, ${rm(t)}, ${t} points.`)};
-$('rst').onclick=()=>{bk=[];paid=false;dup=0;log('Tap a tag to begin.');draw()};$('rst').click();
+$('rst').onclick=()=>{bk=[];paid=false;dup=0;log('Tap a tag to begin.');draw()};$('rst').click();bk=[0,2];log('Two tags already read. Tap another, or press Pay.');draw();
 
 // Access list tester
 const pk=$('pkt');[['DNS',1],['Email',1],['Web',1],['FTP',0],['SSH',0],['RDP',0],['Management VLAN',0]].forEach(([n,ok])=>{let c=0;const d=el('div'),m=el('span','','0'),b=el('button','cbtn','Send');m.append(el('small','',' hits'));b.setAttribute('aria-label','Send '+n+' traffic');d.append(el('span','',n),el('span',ok?'':'d',ok?'permit':'deny'),m,b);
